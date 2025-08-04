@@ -1,0 +1,1620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template inherit_id="website_hr_recruitment.apply" t-name="apply_job_extended">
+        <!-- Replace form content -->
+        <xpath expr="//div[@id='jobs_section']" position="replace">
+             <div id="jobs_section" class="container">
+                <div class="row">
+                    
+                     <!-- ✅ Left: Step Menu -->
+                    <div class="col-md-3">
+                      <ul class="list-group step-menu">
+                        <li class="list-group-item" data-step-target="0">1. Personal Data</li>
+                        <li class="list-group-item" data-step-target="1">2. Scientific Qualifications</li>
+                        <li class="list-group-item active" data-step-target="2">3. Work Experience</li>
+                        <li class="list-group-item" data-step-target="3">4. Training Courses</li>
+                        <li class="list-group-item" data-step-target="4">5. English Language Level</li>
+                      </ul>
+                    </div>
+                    
+                <div class="col-md-9">
+                    <section id="forms" class="col-12 col-md-9 s_website_form o_colored_level" data-vcss="001" data-snippet="s_website_form" data-name="Form">
+                        <div class="container">
+                            <form id="hr_recruitment_form" action="/website/form/" method="post" enctype="multipart/form-data" class="o_mark_required row" data-mark="*" data-model_name="hr.applicant" data-success-mode="redirect" data-success-page="/job-thank-you" hide-change-model="true">
+                                
+                                <div class="s_website_form_rows row s_col_no_bgcolor">
+                                 
+                                 
+                                    <div class="form-step d-none" data-step="0">
+                                        <h4 class="s_website_form_title">Personal Data</h4>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4  s_website_form_required" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="okxf5tc4rxcr">
+                                                            <span class="s_website_form_label_content">First Name</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" name="partner_name" type="text" required="1" placeholder="" id="okxf5tc4rxcr" data-fill-with="name"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field col-md-4 mb-3" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="o85wtl241mej">
+                                                            <span class="s_website_form_label_content">Middle Name</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" required="1" type="text" name="middle_name" placeholder="" id="o85wtl241mej" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="otf52mn1bag">
+                                                            <span class="s_website_form_label_content">Last Name</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" required="1" type="text" name="last_name" placeholder="" id="otf52mn1bag" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="date">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oncjyrsb2wwr">
+                                                            <span class="s_website_form_label_content">Date of Birth</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <div class="s_website_form_date input-group date">
+                                                                <input type="text" required="1" class="form-control datetimepicker-input s_website_form_input" name="date_of_birth" placeholder="" id="oncjyrsb2wwr" data-fill-with="undefined"/>
+                                                                <div class="input-group-text o_input_group_date_icon cursor-pointer">
+                                                                    <i class="fa fa-calendar"/>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="many2one">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oe9qmqf18zdf">
+                                                            <span class="s_website_form_label_content">Nationality </span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <select class="form-select s_website_form_input"  name="nationality_1_id"  id="oe9qmqf18zdf">
+                                                                <option id="oe9qmqf18zdf0" value="3">Afghanistan</option>
+                                                                <option id="oe9qmqf18zdf1" value="6">Albania</option>
+                                                                <option id="oe9qmqf18zdf2" value="62">Algeria</option>
+                                                                <option id="oe9qmqf18zdf3" value="11">American Samoa</option>
+                                                                <option id="oe9qmqf18zdf4" value="1">Andorra</option>
+                                                                <option id="oe9qmqf18zdf5" value="8">Angola</option>
+                                                                <option id="oe9qmqf18zdf6" value="5">Anguilla</option>
+                                                                <option id="oe9qmqf18zdf7" value="9">Antarctica</option>
+                                                                <option id="oe9qmqf18zdf8" value="4">Antigua and Barbuda</option>
+                                                                <option id="oe9qmqf18zdf9" value="10">Argentina</option>
+                                                                <option id="oe9qmqf18zdf10" value="7">Armenia</option>
+                                                                <option id="oe9qmqf18zdf11" value="14">Aruba</option>
+                                                                <option id="oe9qmqf18zdf12" value="13">Australia</option>
+                                                                <option id="oe9qmqf18zdf13" value="12">Austria</option>
+                                                                <option id="oe9qmqf18zdf14" value="16">Azerbaijan</option>
+                                                                <option id="oe9qmqf18zdf15" value="32">Bahamas</option>
+                                                                <option id="oe9qmqf18zdf16" value="23">Bahrain</option>
+                                                                <option id="oe9qmqf18zdf17" value="19">Bangladesh</option>
+                                                                <option id="oe9qmqf18zdf18" value="18">Barbados</option>
+                                                                <option id="oe9qmqf18zdf19" value="36">Belarus</option>
+                                                                <option id="oe9qmqf18zdf20" value="20">Belgium</option>
+                                                                <option id="oe9qmqf18zdf21" value="37">Belize</option>
+                                                                <option id="oe9qmqf18zdf22" value="25">Benin</option>
+                                                                <option id="oe9qmqf18zdf23" value="27">Bermuda</option>
+                                                                <option id="oe9qmqf18zdf24" value="33">Bhutan</option>
+                                                                <option id="oe9qmqf18zdf25" value="29">Bolivia</option>
+                                                                <option id="oe9qmqf18zdf26" value="30">Bonaire, Sint Eustatius and Saba</option>
+                                                                <option id="oe9qmqf18zdf27" value="17">Bosnia and Herzegovina</option>
+                                                                <option id="oe9qmqf18zdf28" value="35">Botswana</option>
+                                                                <option id="oe9qmqf18zdf29" value="34">Bouvet Island</option>
+                                                                <option id="oe9qmqf18zdf30" value="31">Brazil</option>
+                                                                <option id="oe9qmqf18zdf31" value="105">British Indian Ocean Territory</option>
+                                                                <option id="oe9qmqf18zdf32" value="28">Brunei Darussalam</option>
+                                                                <option id="oe9qmqf18zdf33" value="22">Bulgaria</option>
+                                                                <option id="oe9qmqf18zdf34" value="21">Burkina Faso</option>
+                                                                <option id="oe9qmqf18zdf35" value="24">Burundi</option>
+                                                                <option id="oe9qmqf18zdf36" value="116">Cambodia</option>
+                                                                <option id="oe9qmqf18zdf37" value="47">Cameroon</option>
+                                                                <option id="oe9qmqf18zdf38" value="38">Canada</option>
+                                                                <option id="oe9qmqf18zdf39" value="52">Cape Verde</option>
+                                                                <option id="oe9qmqf18zdf40" value="123">Cayman Islands</option>
+                                                                <option id="oe9qmqf18zdf41" value="40">Central African Republic</option>
+                                                                <option id="oe9qmqf18zdf42" value="214">Chad</option>
+                                                                <option id="oe9qmqf18zdf43" value="46">Chile</option>
+                                                                <option id="oe9qmqf18zdf44" value="48">China</option>
+                                                                <option id="oe9qmqf18zdf45" value="54">Christmas Island</option>
+                                                                <option id="oe9qmqf18zdf46" value="39">Cocos (Keeling) Islands</option>
+                                                                <option id="oe9qmqf18zdf47" value="49">Colombia</option>
+                                                                <option id="oe9qmqf18zdf48" value="118">Comoros</option>
+                                                                <option id="oe9qmqf18zdf49" value="42">Congo</option>
+                                                                <option id="oe9qmqf18zdf50" value="45">Cook Islands</option>
+                                                                <option id="oe9qmqf18zdf51" value="50">Costa Rica</option>
+                                                                <option id="oe9qmqf18zdf52" value="97">Croatia</option>
+                                                                <option id="oe9qmqf18zdf53" value="51">Cuba</option>
+                                                                <option id="oe9qmqf18zdf54" value="53">Curaçao</option>
+                                                                <option id="oe9qmqf18zdf55" value="55">Cyprus</option>
+                                                                <option id="oe9qmqf18zdf56" value="56">Czech Republic</option>
+                                                                <option id="oe9qmqf18zdf57" value="44">Côte d'Ivoire</option>
+                                                                <option id="oe9qmqf18zdf58" value="41">Democratic Republic of the Congo</option>
+                                                                <option id="oe9qmqf18zdf59" value="59">Denmark</option>
+                                                                <option id="oe9qmqf18zdf60" value="58">Djibouti</option>
+                                                                <option id="oe9qmqf18zdf61" value="60">Dominica</option>
+                                                                <option id="oe9qmqf18zdf62" value="61">Dominican Republic</option>
+                                                                <option id="oe9qmqf18zdf63" value="63">Ecuador</option>
+                                                                <option id="oe9qmqf18zdf64" value="65">Egypt</option>
+                                                                <option id="oe9qmqf18zdf65" value="209">El Salvador</option>
+                                                                <option id="oe9qmqf18zdf66" value="87">Equatorial Guinea</option>
+                                                                <option id="oe9qmqf18zdf67" value="67">Eritrea</option>
+                                                                <option id="oe9qmqf18zdf68" value="64">Estonia</option>
+                                                                <option id="oe9qmqf18zdf69" value="212">Eswatini</option>
+                                                                <option id="oe9qmqf18zdf70" value="69">Ethiopia</option>
+                                                                <option id="oe9qmqf18zdf71" value="72">Falkland Islands</option>
+                                                                <option id="oe9qmqf18zdf72" value="74">Faroe Islands</option>
+                                                                <option id="oe9qmqf18zdf73" value="71">Fiji</option>
+                                                                <option id="oe9qmqf18zdf74" value="70">Finland</option>
+                                                                <option id="oe9qmqf18zdf75" value="75">France</option>
+                                                                <option id="oe9qmqf18zdf76" value="79">French Guiana</option>
+                                                                <option id="oe9qmqf18zdf77" value="174">French Polynesia</option>
+                                                                <option id="oe9qmqf18zdf78" value="215">French Southern Territories</option>
+                                                                <option id="oe9qmqf18zdf79" value="76">Gabon</option>
+                                                                <option id="oe9qmqf18zdf80" value="84">Gambia</option>
+                                                                <option id="oe9qmqf18zdf81" value="78">Georgia</option>
+                                                                <option id="oe9qmqf18zdf82" value="57">Germany</option>
+                                                                <option id="oe9qmqf18zdf83" value="80">Ghana</option>
+                                                                <option id="oe9qmqf18zdf84" value="81">Gibraltar</option>
+                                                                <option id="oe9qmqf18zdf85" value="88">Greece</option>
+                                                                <option id="oe9qmqf18zdf86" value="83">Greenland</option>
+                                                                <option id="oe9qmqf18zdf87" value="77">Grenada</option>
+                                                                <option id="oe9qmqf18zdf88" value="86">Guadeloupe</option>
+                                                                <option id="oe9qmqf18zdf89" value="91">Guam</option>
+                                                                <option id="oe9qmqf18zdf90" value="90">Guatemala</option>
+                                                                <option id="oe9qmqf18zdf91" value="82">Guernsey</option>
+                                                                <option id="oe9qmqf18zdf92" value="85">Guinea</option>
+                                                                <option id="oe9qmqf18zdf93" value="92">Guinea-Bissau</option>
+                                                                <option id="oe9qmqf18zdf94" value="93">Guyana</option>
+                                                                <option id="oe9qmqf18zdf95" value="98">Haiti</option>
+                                                                <option id="oe9qmqf18zdf96" value="95">Heard Island and McDonald Islands</option>
+                                                                <option id="oe9qmqf18zdf97" value="236">Holy See (Vatican City State)</option>
+                                                                <option id="oe9qmqf18zdf98" value="96">Honduras</option>
+                                                                <option id="oe9qmqf18zdf99" value="94">Hong Kong</option>
+                                                                <option id="oe9qmqf18zdf100" value="99">Hungary</option>
+                                                                <option id="oe9qmqf18zdf101" value="108">Iceland</option>
+                                                                <option id="oe9qmqf18zdf102" value="104">India</option>
+                                                                <option id="oe9qmqf18zdf103" value="100">Indonesia</option>
+                                                                <option id="oe9qmqf18zdf104" value="107">Iran</option>
+                                                                <option id="oe9qmqf18zdf105" value="106">Iraq</option>
+                                                                <option id="oe9qmqf18zdf106" value="101">Ireland</option>
+                                                                <option id="oe9qmqf18zdf107" value="103">Isle of Man</option>
+                                                                <option id="oe9qmqf18zdf108" value="102">Israel</option>
+                                                                <option id="oe9qmqf18zdf109" value="109">Italy</option>
+                                                                <option id="oe9qmqf18zdf110" value="111">Jamaica</option>
+                                                                <option id="oe9qmqf18zdf111" value="113">Japan</option>
+                                                                <option id="oe9qmqf18zdf112" value="110">Jersey</option>
+                                                                <option id="oe9qmqf18zdf113" value="112">Jordan</option>
+                                                                <option id="oe9qmqf18zdf114" value="124">Kazakhstan</option>
+                                                                <option id="oe9qmqf18zdf115" value="114">Kenya</option>
+                                                                <option id="oe9qmqf18zdf116" value="117">Kiribati</option>
+                                                                <option id="oe9qmqf18zdf117" value="250">Kosovo</option>
+                                                                <option id="oe9qmqf18zdf118" value="122">Kuwait</option>
+                                                                <option id="oe9qmqf18zdf119" value="115">Kyrgyzstan</option>
+                                                                <option id="oe9qmqf18zdf120" value="125">Laos</option>
+                                                                <option id="oe9qmqf18zdf121" value="134">Latvia</option>
+                                                                <option id="oe9qmqf18zdf122" value="126">Lebanon</option>
+                                                                <option id="oe9qmqf18zdf123" value="131">Lesotho</option>
+                                                                <option id="oe9qmqf18zdf124" value="130">Liberia</option>
+                                                                <option id="oe9qmqf18zdf125" value="135">Libya</option>
+                                                                <option id="oe9qmqf18zdf126" value="128">Liechtenstein</option>
+                                                                <option id="oe9qmqf18zdf127" value="132">Lithuania</option>
+                                                                <option id="oe9qmqf18zdf128" value="133">Luxembourg</option>
+                                                                <option id="oe9qmqf18zdf129" value="147">Macau</option>
+                                                                <option id="oe9qmqf18zdf130" value="141">Madagascar</option>
+                                                                <option id="oe9qmqf18zdf131" value="155">Malawi</option>
+                                                                <option id="oe9qmqf18zdf132" value="157">Malaysia</option>
+                                                                <option id="oe9qmqf18zdf133" value="154">Maldives</option>
+                                                                <option id="oe9qmqf18zdf134" value="144">Mali</option>
+                                                                <option id="oe9qmqf18zdf135" value="152">Malta</option>
+                                                                <option id="oe9qmqf18zdf136" value="142">Marshall Islands</option>
+                                                                <option id="oe9qmqf18zdf137" value="149">Martinique</option>
+                                                                <option id="oe9qmqf18zdf138" value="150">Mauritania</option>
+                                                                <option id="oe9qmqf18zdf139" value="153">Mauritius</option>
+                                                                <option id="oe9qmqf18zdf140" value="246">Mayotte</option>
+                                                                <option id="oe9qmqf18zdf141" value="156">Mexico</option>
+                                                                <option id="oe9qmqf18zdf142" value="73">Micronesia</option>
+                                                                <option id="oe9qmqf18zdf143" value="138">Moldova</option>
+                                                                <option id="oe9qmqf18zdf144" value="137">Monaco</option>
+                                                                <option id="oe9qmqf18zdf145" value="146">Mongolia</option>
+                                                                <option id="oe9qmqf18zdf146" value="139">Montenegro</option>
+                                                                <option id="oe9qmqf18zdf147" value="151">Montserrat</option>
+                                                                <option id="oe9qmqf18zdf148" value="136">Morocco</option>
+                                                                <option id="oe9qmqf18zdf149" value="158">Mozambique</option>
+                                                                <option id="oe9qmqf18zdf150" value="145">Myanmar</option>
+                                                                <option id="oe9qmqf18zdf151" value="159">Namibia</option>
+                                                                <option id="oe9qmqf18zdf152" value="168">Nauru</option>
+                                                                <option id="oe9qmqf18zdf153" value="167">Nepal</option>
+                                                                <option id="oe9qmqf18zdf154" value="165">Netherlands</option>
+                                                                <option id="oe9qmqf18zdf155" value="160">New Caledonia</option>
+                                                                <option id="oe9qmqf18zdf156" value="170">New Zealand</option>
+                                                                <option id="oe9qmqf18zdf157" value="164">Nicaragua</option>
+                                                                <option id="oe9qmqf18zdf158" value="161">Niger</option>
+                                                                <option id="oe9qmqf18zdf159" value="163">Nigeria</option>
+                                                                <option id="oe9qmqf18zdf160" value="169">Niue</option>
+                                                                <option id="oe9qmqf18zdf161" value="162">Norfolk Island</option>
+                                                                <option id="oe9qmqf18zdf162" value="120">North Korea</option>
+                                                                <option id="oe9qmqf18zdf163" value="143">North Macedonia</option>
+                                                                <option id="oe9qmqf18zdf164" value="148">Northern Mariana Islands</option>
+                                                                <option id="oe9qmqf18zdf165" value="166">Norway</option>
+                                                                <option id="oe9qmqf18zdf166" value="171">Oman</option>
+                                                                <option id="oe9qmqf18zdf167" value="177">Pakistan</option>
+                                                                <option id="oe9qmqf18zdf168" value="184">Palau</option>
+                                                                <option id="oe9qmqf18zdf169" value="172">Panama</option>
+                                                                <option id="oe9qmqf18zdf170" value="175">Papua New Guinea</option>
+                                                                <option id="oe9qmqf18zdf171" value="185">Paraguay</option>
+                                                                <option id="oe9qmqf18zdf172" value="173">Peru</option>
+                                                                <option id="oe9qmqf18zdf173" value="176">Philippines</option>
+                                                                <option id="oe9qmqf18zdf174" value="180">Pitcairn Islands</option>
+                                                                <option id="oe9qmqf18zdf175" value="178">Poland</option>
+                                                                <option id="oe9qmqf18zdf176" value="183">Portugal</option>
+                                                                <option id="oe9qmqf18zdf177" value="181">Puerto Rico</option>
+                                                                <option id="oe9qmqf18zdf178" value="186">Qatar</option>
+                                                                <option id="oe9qmqf18zdf179" value="188">Romania</option>
+                                                                <option id="oe9qmqf18zdf180" value="190">Russian Federation</option>
+                                                                <option id="oe9qmqf18zdf181" value="191">Rwanda</option>
+                                                                <option id="oe9qmqf18zdf182" value="187">Réunion</option>
+                                                                <option id="oe9qmqf18zdf183" value="26">Saint Barthélémy</option>
+                                                                <option id="oe9qmqf18zdf184" value="198">Saint Helena, Ascension and Tristan da Cunha</option>
+                                                                <option id="oe9qmqf18zdf185" value="119">Saint Kitts and Nevis</option>
+                                                                <option id="oe9qmqf18zdf186" value="127">Saint Lucia</option>
+                                                                <option id="oe9qmqf18zdf187" value="140">Saint Martin (French part)</option>
+                                                                <option id="oe9qmqf18zdf188" value="179">Saint Pierre and Miquelon</option>
+                                                                <option id="oe9qmqf18zdf189" value="237">Saint Vincent and the Grenadines</option>
+                                                                <option id="oe9qmqf18zdf190" value="244">Samoa</option>
+                                                                <option id="oe9qmqf18zdf191" value="203">San Marino</option>
+                                                                <option id="oe9qmqf18zdf192" value="192">Saudi Arabia</option>
+                                                                <option id="oe9qmqf18zdf193" value="204">Senegal</option>
+                                                                <option id="oe9qmqf18zdf194" value="189">Serbia</option>
+                                                                <option id="oe9qmqf18zdf195" value="194">Seychelles</option>
+                                                                <option id="oe9qmqf18zdf196" value="202">Sierra Leone</option>
+                                                                <option id="oe9qmqf18zdf197" value="197">Singapore</option>
+                                                                <option id="oe9qmqf18zdf198" value="210">Sint Maarten (Dutch part)</option>
+                                                                <option id="oe9qmqf18zdf199" value="201">Slovakia</option>
+                                                                <option id="oe9qmqf18zdf200" value="199">Slovenia</option>
+                                                                <option id="oe9qmqf18zdf201" value="193">Solomon Islands</option>
+                                                                <option id="oe9qmqf18zdf202" value="205">Somalia</option>
+                                                                <option id="oe9qmqf18zdf203" value="247">South Africa</option>
+                                                                <option id="oe9qmqf18zdf204" value="89">South Georgia and the South Sandwich Islands</option>
+                                                                <option id="oe9qmqf18zdf205" value="121">South Korea</option>
+                                                                <option id="oe9qmqf18zdf206" value="207">South Sudan</option>
+                                                                <option id="oe9qmqf18zdf207" value="68">Spain</option>
+                                                                <option id="oe9qmqf18zdf208" value="129">Sri Lanka</option>
+                                                                <option id="oe9qmqf18zdf209" value="182">State of Palestine</option>
+                                                                <option id="oe9qmqf18zdf210" value="195">Sudan</option>
+                                                                <option id="oe9qmqf18zdf211" value="206">Suriname</option>
+                                                                <option id="oe9qmqf18zdf212" value="200">Svalbard and Jan Mayen</option>
+                                                                <option id="oe9qmqf18zdf213" value="196">Sweden</option>
+                                                                <option id="oe9qmqf18zdf214" value="43">Switzerland</option>
+                                                                <option id="oe9qmqf18zdf215" value="211">Syria</option>
+                                                                <option id="oe9qmqf18zdf216" value="208">São Tomé and Príncipe</option>
+                                                                <option id="oe9qmqf18zdf217" value="227">Taiwan</option>
+                                                                <option id="oe9qmqf18zdf218" value="218">Tajikistan</option>
+                                                                <option id="oe9qmqf18zdf219" value="228">Tanzania</option>
+                                                                <option id="oe9qmqf18zdf220" value="217">Thailand</option>
+                                                                <option id="oe9qmqf18zdf221" value="223">Timor-Leste</option>
+                                                                <option id="oe9qmqf18zdf222" value="216">Togo</option>
+                                                                <option id="oe9qmqf18zdf223" value="219">Tokelau</option>
+                                                                <option id="oe9qmqf18zdf224" value="222">Tonga</option>
+                                                                <option id="oe9qmqf18zdf225" value="225">Trinidad and Tobago</option>
+                                                                <option id="oe9qmqf18zdf226" value="221">Tunisia</option>
+                                                                <option id="oe9qmqf18zdf227" value="220">Turkmenistan</option>
+                                                                <option id="oe9qmqf18zdf228" value="213">Turks and Caicos Islands</option>
+                                                                <option id="oe9qmqf18zdf229" value="226">Tuvalu</option>
+                                                                <option id="oe9qmqf18zdf230" value="224">Türkiye</option>
+                                                                <option id="oe9qmqf18zdf231" value="232">USA Minor Outlying Islands</option>
+                                                                <option id="oe9qmqf18zdf232" value="230">Uganda</option>
+                                                                <option id="oe9qmqf18zdf233" value="229">Ukraine</option>
+                                                                <option id="oe9qmqf18zdf234" value="2">United Arab Emirates</option>
+                                                                <option id="oe9qmqf18zdf235" value="231">United Kingdom</option>
+                                                                <option id="oe9qmqf18zdf236" value="233">United States</option>
+                                                                <option id="oe9qmqf18zdf237" value="234">Uruguay</option>
+                                                                <option id="oe9qmqf18zdf238" value="235">Uzbekistan</option>
+                                                                <option id="oe9qmqf18zdf239" value="242">Vanuatu</option>
+                                                                <option id="oe9qmqf18zdf240" value="238">Venezuela</option>
+                                                                <option id="oe9qmqf18zdf241" value="241">Vietnam</option>
+                                                                <option id="oe9qmqf18zdf242" value="239">Virgin Islands (British)</option>
+                                                                <option id="oe9qmqf18zdf243" value="240">Virgin Islands (USA)</option>
+                                                                <option id="oe9qmqf18zdf244" value="243">Wallis and Futuna</option>
+                                                                <option id="oe9qmqf18zdf245" value="66">Western Sahara</option>
+                                                                <option id="oe9qmqf18zdf246" value="245">Yemen</option>
+                                                                <option id="oe9qmqf18zdf247" value="248">Zambia</option>
+                                                                <option id="oe9qmqf18zdf248" value="249">Zimbabwe</option>
+                                                                <option id="oe9qmqf18zdf249" value="15">Åland Islands</option>
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="many2one">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oh0z746ox6yf">
+                                                            <span class="s_website_form_label_content">Place of Birth</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <select class="form-select s_website_form_input"  name="nationality_2_id" id="oh0z746ox6yf">
+                                                                <option id="oh0z746ox6yf0" value="3">Afghanistan</option>
+                                                                <option id="oh0z746ox6yf1" value="6">Albania</option>
+                                                                <option id="oh0z746ox6yf2" value="62">Algeria</option>
+                                                                <option id="oh0z746ox6yf3" value="11">American Samoa</option>
+                                                                <option id="oh0z746ox6yf4" value="1">Andorra</option>
+                                                                <option id="oh0z746ox6yf5" value="8">Angola</option>
+                                                                <option id="oh0z746ox6yf6" value="5">Anguilla</option>
+                                                                <option id="oh0z746ox6yf7" value="9">Antarctica</option>
+                                                                <option id="oh0z746ox6yf8" value="4">Antigua and Barbuda</option>
+                                                                <option id="oh0z746ox6yf9" value="10">Argentina</option>
+                                                                <option id="oh0z746ox6yf10" value="7">Armenia</option>
+                                                                <option id="oh0z746ox6yf11" value="14">Aruba</option>
+                                                                <option id="oh0z746ox6yf12" value="13">Australia</option>
+                                                                <option id="oh0z746ox6yf13" value="12">Austria</option>
+                                                                <option id="oh0z746ox6yf14" value="16">Azerbaijan</option>
+                                                                <option id="oh0z746ox6yf15" value="32">Bahamas</option>
+                                                                <option id="oh0z746ox6yf16" value="23">Bahrain</option>
+                                                                <option id="oh0z746ox6yf17" value="19">Bangladesh</option>
+                                                                <option id="oh0z746ox6yf18" value="18">Barbados</option>
+                                                                <option id="oh0z746ox6yf19" value="36">Belarus</option>
+                                                                <option id="oh0z746ox6yf20" value="20">Belgium</option>
+                                                                <option id="oh0z746ox6yf21" value="37">Belize</option>
+                                                                <option id="oh0z746ox6yf22" value="25">Benin</option>
+                                                                <option id="oh0z746ox6yf23" value="27">Bermuda</option>
+                                                                <option id="oh0z746ox6yf24" value="33">Bhutan</option>
+                                                                <option id="oh0z746ox6yf25" value="29">Bolivia</option>
+                                                                <option id="oh0z746ox6yf26" value="30">Bonaire, Sint Eustatius and Saba</option>
+                                                                <option id="oh0z746ox6yf27" value="17">Bosnia and Herzegovina</option>
+                                                                <option id="oh0z746ox6yf28" value="35">Botswana</option>
+                                                                <option id="oh0z746ox6yf29" value="34">Bouvet Island</option>
+                                                                <option id="oh0z746ox6yf30" value="31">Brazil</option>
+                                                                <option id="oh0z746ox6yf31" value="105">British Indian Ocean Territory</option>
+                                                                <option id="oh0z746ox6yf32" value="28">Brunei Darussalam</option>
+                                                                <option id="oh0z746ox6yf33" value="22">Bulgaria</option>
+                                                                <option id="oh0z746ox6yf34" value="21">Burkina Faso</option>
+                                                                <option id="oh0z746ox6yf35" value="24">Burundi</option>
+                                                                <option id="oh0z746ox6yf36" value="116">Cambodia</option>
+                                                                <option id="oh0z746ox6yf37" value="47">Cameroon</option>
+                                                                <option id="oh0z746ox6yf38" value="38">Canada</option>
+                                                                <option id="oh0z746ox6yf39" value="52">Cape Verde</option>
+                                                                <option id="oh0z746ox6yf40" value="123">Cayman Islands</option>
+                                                                <option id="oh0z746ox6yf41" value="40">Central African Republic</option>
+                                                                <option id="oh0z746ox6yf42" value="214">Chad</option>
+                                                                <option id="oh0z746ox6yf43" value="46">Chile</option>
+                                                                <option id="oh0z746ox6yf44" value="48">China</option>
+                                                                <option id="oh0z746ox6yf45" value="54">Christmas Island</option>
+                                                                <option id="oh0z746ox6yf46" value="39">Cocos (Keeling) Islands</option>
+                                                                <option id="oh0z746ox6yf47" value="49">Colombia</option>
+                                                                <option id="oh0z746ox6yf48" value="118">Comoros</option>
+                                                                <option id="oh0z746ox6yf49" value="42">Congo</option>
+                                                                <option id="oh0z746ox6yf50" value="45">Cook Islands</option>
+                                                                <option id="oh0z746ox6yf51" value="50">Costa Rica</option>
+                                                                <option id="oh0z746ox6yf52" value="97">Croatia</option>
+                                                                <option id="oh0z746ox6yf53" value="51">Cuba</option>
+                                                                <option id="oh0z746ox6yf54" value="53">Curaçao</option>
+                                                                <option id="oh0z746ox6yf55" value="55">Cyprus</option>
+                                                                <option id="oh0z746ox6yf56" value="56">Czech Republic</option>
+                                                                <option id="oh0z746ox6yf57" value="44">Côte d'Ivoire</option>
+                                                                <option id="oh0z746ox6yf58" value="41">Democratic Republic of the Congo</option>
+                                                                <option id="oh0z746ox6yf59" value="59">Denmark</option>
+                                                                <option id="oh0z746ox6yf60" value="58">Djibouti</option>
+                                                                <option id="oh0z746ox6yf61" value="60">Dominica</option>
+                                                                <option id="oh0z746ox6yf62" value="61">Dominican Republic</option>
+                                                                <option id="oh0z746ox6yf63" value="63">Ecuador</option>
+                                                                <option id="oh0z746ox6yf64" value="65">Egypt</option>
+                                                                <option id="oh0z746ox6yf65" value="209">El Salvador</option>
+                                                                <option id="oh0z746ox6yf66" value="87">Equatorial Guinea</option>
+                                                                <option id="oh0z746ox6yf67" value="67">Eritrea</option>
+                                                                <option id="oh0z746ox6yf68" value="64">Estonia</option>
+                                                                <option id="oh0z746ox6yf69" value="212">Eswatini</option>
+                                                                <option id="oh0z746ox6yf70" value="69">Ethiopia</option>
+                                                                <option id="oh0z746ox6yf71" value="72">Falkland Islands</option>
+                                                                <option id="oh0z746ox6yf72" value="74">Faroe Islands</option>
+                                                                <option id="oh0z746ox6yf73" value="71">Fiji</option>
+                                                                <option id="oh0z746ox6yf74" value="70">Finland</option>
+                                                                <option id="oh0z746ox6yf75" value="75">France</option>
+                                                                <option id="oh0z746ox6yf76" value="79">French Guiana</option>
+                                                                <option id="oh0z746ox6yf77" value="174">French Polynesia</option>
+                                                                <option id="oh0z746ox6yf78" value="215">French Southern Territories</option>
+                                                                <option id="oh0z746ox6yf79" value="76">Gabon</option>
+                                                                <option id="oh0z746ox6yf80" value="84">Gambia</option>
+                                                                <option id="oh0z746ox6yf81" value="78">Georgia</option>
+                                                                <option id="oh0z746ox6yf82" value="57">Germany</option>
+                                                                <option id="oh0z746ox6yf83" value="80">Ghana</option>
+                                                                <option id="oh0z746ox6yf84" value="81">Gibraltar</option>
+                                                                <option id="oh0z746ox6yf85" value="88">Greece</option>
+                                                                <option id="oh0z746ox6yf86" value="83">Greenland</option>
+                                                                <option id="oh0z746ox6yf87" value="77">Grenada</option>
+                                                                <option id="oh0z746ox6yf88" value="86">Guadeloupe</option>
+                                                                <option id="oh0z746ox6yf89" value="91">Guam</option>
+                                                                <option id="oh0z746ox6yf90" value="90">Guatemala</option>
+                                                                <option id="oh0z746ox6yf91" value="82">Guernsey</option>
+                                                                <option id="oh0z746ox6yf92" value="85">Guinea</option>
+                                                                <option id="oh0z746ox6yf93" value="92">Guinea-Bissau</option>
+                                                                <option id="oh0z746ox6yf94" value="93">Guyana</option>
+                                                                <option id="oh0z746ox6yf95" value="98">Haiti</option>
+                                                                <option id="oh0z746ox6yf96" value="95">Heard Island and McDonald Islands</option>
+                                                                <option id="oh0z746ox6yf97" value="236">Holy See (Vatican City State)</option>
+                                                                <option id="oh0z746ox6yf98" value="96">Honduras</option>
+                                                                <option id="oh0z746ox6yf99" value="94">Hong Kong</option>
+                                                                <option id="oh0z746ox6yf100" value="99">Hungary</option>
+                                                                <option id="oh0z746ox6yf101" value="108">Iceland</option>
+                                                                <option id="oh0z746ox6yf102" value="104">India</option>
+                                                                <option id="oh0z746ox6yf103" value="100">Indonesia</option>
+                                                                <option id="oh0z746ox6yf104" value="107">Iran</option>
+                                                                <option id="oh0z746ox6yf105" value="106">Iraq</option>
+                                                                <option id="oh0z746ox6yf106" value="101">Ireland</option>
+                                                                <option id="oh0z746ox6yf107" value="103">Isle of Man</option>
+                                                                <option id="oh0z746ox6yf108" value="102">Israel</option>
+                                                                <option id="oh0z746ox6yf109" value="109">Italy</option>
+                                                                <option id="oh0z746ox6yf110" value="111">Jamaica</option>
+                                                                <option id="oh0z746ox6yf111" value="113">Japan</option>
+                                                                <option id="oh0z746ox6yf112" value="110">Jersey</option>
+                                                                <option id="oh0z746ox6yf113" value="112">Jordan</option>
+                                                                <option id="oh0z746ox6yf114" value="124">Kazakhstan</option>
+                                                                <option id="oh0z746ox6yf115" value="114">Kenya</option>
+                                                                <option id="oh0z746ox6yf116" value="117">Kiribati</option>
+                                                                <option id="oh0z746ox6yf117" value="250">Kosovo</option>
+                                                                <option id="oh0z746ox6yf118" value="122">Kuwait</option>
+                                                                <option id="oh0z746ox6yf119" value="115">Kyrgyzstan</option>
+                                                                <option id="oh0z746ox6yf120" value="125">Laos</option>
+                                                                <option id="oh0z746ox6yf121" value="134">Latvia</option>
+                                                                <option id="oh0z746ox6yf122" value="126">Lebanon</option>
+                                                                <option id="oh0z746ox6yf123" value="131">Lesotho</option>
+                                                                <option id="oh0z746ox6yf124" value="130">Liberia</option>
+                                                                <option id="oh0z746ox6yf125" value="135">Libya</option>
+                                                                <option id="oh0z746ox6yf126" value="128">Liechtenstein</option>
+                                                                <option id="oh0z746ox6yf127" value="132">Lithuania</option>
+                                                                <option id="oh0z746ox6yf128" value="133">Luxembourg</option>
+                                                                <option id="oh0z746ox6yf129" value="147">Macau</option>
+                                                                <option id="oh0z746ox6yf130" value="141">Madagascar</option>
+                                                                <option id="oh0z746ox6yf131" value="155">Malawi</option>
+                                                                <option id="oh0z746ox6yf132" value="157">Malaysia</option>
+                                                                <option id="oh0z746ox6yf133" value="154">Maldives</option>
+                                                                <option id="oh0z746ox6yf134" value="144">Mali</option>
+                                                                <option id="oh0z746ox6yf135" value="152">Malta</option>
+                                                                <option id="oh0z746ox6yf136" value="142">Marshall Islands</option>
+                                                                <option id="oh0z746ox6yf137" value="149">Martinique</option>
+                                                                <option id="oh0z746ox6yf138" value="150">Mauritania</option>
+                                                                <option id="oh0z746ox6yf139" value="153">Mauritius</option>
+                                                                <option id="oh0z746ox6yf140" value="246">Mayotte</option>
+                                                                <option id="oh0z746ox6yf141" value="156">Mexico</option>
+                                                                <option id="oh0z746ox6yf142" value="73">Micronesia</option>
+                                                                <option id="oh0z746ox6yf143" value="138">Moldova</option>
+                                                                <option id="oh0z746ox6yf144" value="137">Monaco</option>
+                                                                <option id="oh0z746ox6yf145" value="146">Mongolia</option>
+                                                                <option id="oh0z746ox6yf146" value="139">Montenegro</option>
+                                                                <option id="oh0z746ox6yf147" value="151">Montserrat</option>
+                                                                <option id="oh0z746ox6yf148" value="136">Morocco</option>
+                                                                <option id="oh0z746ox6yf149" value="158">Mozambique</option>
+                                                                <option id="oh0z746ox6yf150" value="145">Myanmar</option>
+                                                                <option id="oh0z746ox6yf151" value="159">Namibia</option>
+                                                                <option id="oh0z746ox6yf152" value="168">Nauru</option>
+                                                                <option id="oh0z746ox6yf153" value="167">Nepal</option>
+                                                                <option id="oh0z746ox6yf154" value="165">Netherlands</option>
+                                                                <option id="oh0z746ox6yf155" value="160">New Caledonia</option>
+                                                                <option id="oh0z746ox6yf156" value="170">New Zealand</option>
+                                                                <option id="oh0z746ox6yf157" value="164">Nicaragua</option>
+                                                                <option id="oh0z746ox6yf158" value="161">Niger</option>
+                                                                <option id="oh0z746ox6yf159" value="163">Nigeria</option>
+                                                                <option id="oh0z746ox6yf160" value="169">Niue</option>
+                                                                <option id="oh0z746ox6yf161" value="162">Norfolk Island</option>
+                                                                <option id="oh0z746ox6yf162" value="120">North Korea</option>
+                                                                <option id="oh0z746ox6yf163" value="143">North Macedonia</option>
+                                                                <option id="oh0z746ox6yf164" value="148">Northern Mariana Islands</option>
+                                                                <option id="oh0z746ox6yf165" value="166">Norway</option>
+                                                                <option id="oh0z746ox6yf166" value="171">Oman</option>
+                                                                <option id="oh0z746ox6yf167" value="177">Pakistan</option>
+                                                                <option id="oh0z746ox6yf168" value="184">Palau</option>
+                                                                <option id="oh0z746ox6yf169" value="172">Panama</option>
+                                                                <option id="oh0z746ox6yf170" value="175">Papua New Guinea</option>
+                                                                <option id="oh0z746ox6yf171" value="185">Paraguay</option>
+                                                                <option id="oh0z746ox6yf172" value="173">Peru</option>
+                                                                <option id="oh0z746ox6yf173" value="176">Philippines</option>
+                                                                <option id="oh0z746ox6yf174" value="180">Pitcairn Islands</option>
+                                                                <option id="oh0z746ox6yf175" value="178">Poland</option>
+                                                                <option id="oh0z746ox6yf176" value="183">Portugal</option>
+                                                                <option id="oh0z746ox6yf177" value="181">Puerto Rico</option>
+                                                                <option id="oh0z746ox6yf178" value="186">Qatar</option>
+                                                                <option id="oh0z746ox6yf179" value="188">Romania</option>
+                                                                <option id="oh0z746ox6yf180" value="190">Russian Federation</option>
+                                                                <option id="oh0z746ox6yf181" value="191">Rwanda</option>
+                                                                <option id="oh0z746ox6yf182" value="187">Réunion</option>
+                                                                <option id="oh0z746ox6yf183" value="26">Saint Barthélémy</option>
+                                                                <option id="oh0z746ox6yf184" value="198">Saint Helena, Ascension and Tristan da Cunha</option>
+                                                                <option id="oh0z746ox6yf185" value="119">Saint Kitts and Nevis</option>
+                                                                <option id="oh0z746ox6yf186" value="127">Saint Lucia</option>
+                                                                <option id="oh0z746ox6yf187" value="140">Saint Martin (French part)</option>
+                                                                <option id="oh0z746ox6yf188" value="179">Saint Pierre and Miquelon</option>
+                                                                <option id="oh0z746ox6yf189" value="237">Saint Vincent and the Grenadines</option>
+                                                                <option id="oh0z746ox6yf190" value="244">Samoa</option>
+                                                                <option id="oh0z746ox6yf191" value="203">San Marino</option>
+                                                                <option id="oh0z746ox6yf192" value="192">Saudi Arabia</option>
+                                                                <option id="oh0z746ox6yf193" value="204">Senegal</option>
+                                                                <option id="oh0z746ox6yf194" value="189">Serbia</option>
+                                                                <option id="oh0z746ox6yf195" value="194">Seychelles</option>
+                                                                <option id="oh0z746ox6yf196" value="202">Sierra Leone</option>
+                                                                <option id="oh0z746ox6yf197" value="197">Singapore</option>
+                                                                <option id="oh0z746ox6yf198" value="210">Sint Maarten (Dutch part)</option>
+                                                                <option id="oh0z746ox6yf199" value="201">Slovakia</option>
+                                                                <option id="oh0z746ox6yf200" value="199">Slovenia</option>
+                                                                <option id="oh0z746ox6yf201" value="193">Solomon Islands</option>
+                                                                <option id="oh0z746ox6yf202" value="205">Somalia</option>
+                                                                <option id="oh0z746ox6yf203" value="247">South Africa</option>
+                                                                <option id="oh0z746ox6yf204" value="89">South Georgia and the South Sandwich Islands</option>
+                                                                <option id="oh0z746ox6yf205" value="121">South Korea</option>
+                                                                <option id="oh0z746ox6yf206" value="207">South Sudan</option>
+                                                                <option id="oh0z746ox6yf207" value="68">Spain</option>
+                                                                <option id="oh0z746ox6yf208" value="129">Sri Lanka</option>
+                                                                <option id="oh0z746ox6yf209" value="182">State of Palestine</option>
+                                                                <option id="oh0z746ox6yf210" value="195">Sudan</option>
+                                                                <option id="oh0z746ox6yf211" value="206">Suriname</option>
+                                                                <option id="oh0z746ox6yf212" value="200">Svalbard and Jan Mayen</option>
+                                                                <option id="oh0z746ox6yf213" value="196">Sweden</option>
+                                                                <option id="oh0z746ox6yf214" value="43">Switzerland</option>
+                                                                <option id="oh0z746ox6yf215" value="211">Syria</option>
+                                                                <option id="oh0z746ox6yf216" value="208">São Tomé and Príncipe</option>
+                                                                <option id="oh0z746ox6yf217" value="227">Taiwan</option>
+                                                                <option id="oh0z746ox6yf218" value="218">Tajikistan</option>
+                                                                <option id="oh0z746ox6yf219" value="228">Tanzania</option>
+                                                                <option id="oh0z746ox6yf220" value="217">Thailand</option>
+                                                                <option id="oh0z746ox6yf221" value="223">Timor-Leste</option>
+                                                                <option id="oh0z746ox6yf222" value="216">Togo</option>
+                                                                <option id="oh0z746ox6yf223" value="219">Tokelau</option>
+                                                                <option id="oh0z746ox6yf224" value="222">Tonga</option>
+                                                                <option id="oh0z746ox6yf225" value="225">Trinidad and Tobago</option>
+                                                                <option id="oh0z746ox6yf226" value="221">Tunisia</option>
+                                                                <option id="oh0z746ox6yf227" value="220">Turkmenistan</option>
+                                                                <option id="oh0z746ox6yf228" value="213">Turks and Caicos Islands</option>
+                                                                <option id="oh0z746ox6yf229" value="226">Tuvalu</option>
+                                                                <option id="oh0z746ox6yf230" value="224">Türkiye</option>
+                                                                <option id="oh0z746ox6yf231" value="232">USA Minor Outlying Islands</option>
+                                                                <option id="oh0z746ox6yf232" value="230">Uganda</option>
+                                                                <option id="oh0z746ox6yf233" value="229">Ukraine</option>
+                                                                <option id="oh0z746ox6yf234" value="2">United Arab Emirates</option>
+                                                                <option id="oh0z746ox6yf235" value="231">United Kingdom</option>
+                                                                <option id="oh0z746ox6yf236" value="233">United States</option>
+                                                                <option id="oh0z746ox6yf237" value="234">Uruguay</option>
+                                                                <option id="oh0z746ox6yf238" value="235">Uzbekistan</option>
+                                                                <option id="oh0z746ox6yf239" value="242">Vanuatu</option>
+                                                                <option id="oh0z746ox6yf240" value="238">Venezuela</option>
+                                                                <option id="oh0z746ox6yf241" value="241">Vietnam</option>
+                                                                <option id="oh0z746ox6yf242" value="239">Virgin Islands (British)</option>
+                                                                <option id="oh0z746ox6yf243" value="240">Virgin Islands (USA)</option>
+                                                                <option id="oh0z746ox6yf244" value="243">Wallis and Futuna</option>
+                                                                <option id="oh0z746ox6yf245" value="66">Western Sahara</option>
+                                                                <option id="oh0z746ox6yf246" value="245">Yemen</option>
+                                                                <option id="oh0z746ox6yf247" value="248">Zambia</option>
+                                                                <option id="oh0z746ox6yf248" value="249">Zimbabwe</option>
+                                                                <option id="oh0z746ox6yf249" value="15">Åland Islands</option>
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="ok8wos3vxcc">
+                                                            <span class="s_website_form_label_content">Religion</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" required="1" type="text" name="religion" placeholder="" id="ok8wos3vxcc" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4 mb-3 py-2 s_website_form_field s_website_form_required" data-type="email" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-4 col-sm-auto s_website_form_label" style="width: 200px" for="recruitment2">
+                                                            <span class="s_website_form_label_content">Your Email</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input id="recruitment2" type="email" class="form-control s_website_form_input" name="email_from" required="1" data-fill-with="email"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4 mb-3 py-2 s_website_form_field s_website_form_required" data-type="char" data-name="Field">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-4 col-sm-auto s_website_form_label" style="width: 200px" for="recruitment3">
+                                                            <span class="s_website_form_label_content">Your Phone Number</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input id="recruitment3" type="tel" class="form-control s_website_form_input" name="partner_phone" required="1" data-fill-with="phone"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oueioi17art">
+                                                            <span class="s_website_form_label_content">Social Insurance</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" name="social_insurance" placeholder="" id="oueioi17art" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="omfea38kssd8">
+                                                            <span class="s_website_form_label_content">Disease</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" name="disease" placeholder="" id="omfea38kssd8" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="otcen3umhpc">
+                                                            <span class="s_website_form_label_content">Civil Court</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" name="civil_court" placeholder="" id="otcen3umhpc" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="selection">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-sm-auto s_website_form_label" style="width: 200px" for="oca5gplnuqf">
+                                                            <span class="s_website_form_label_content">Worked for Al Rabie?</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <div class="row s_col_no_resize s_col_no_bgcolor s_website_form_multiple" data-name="previously_worked" data-display="horizontal">
+                                                                <div class="radio col-12 col-lg-4 col-md-6">
+                                                                    <div class="form-check">
+                                                                        <input type="radio" class="s_website_form_input form-check-input" id="oca5gplnuqf0" name="previously_worked" value="yes" data-fill-with="undefined"/>
+                                                                        <label class="form-check-label s_website_form_check_label" for="oca5gplnuqf0">Yes</label>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="radio col-12 col-lg-4 col-md-6">
+                                                                    <div class="form-check">
+                                                                        <input type="radio" class="s_website_form_input form-check-input" id="oca5gplnuqf1" name="previously_worked" value="no"/>
+                                                                        <label class="form-check-label s_website_form_check_label" for="oca5gplnuqf1">No</label>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="selection">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-sm-auto s_website_form_label" style="width: 200px" for="ojmhhokqo00k">
+                                                            <span class="s_website_form_label_content">Social Status</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <div class="row s_col_no_resize s_col_no_bgcolor s_website_form_multiple" data-name="social_status" data-display="horizontal">
+                                                                <div class="radio col-12 col-lg-4 col-md-6">
+                                                                    <div class="form-check">
+                                                                        <input type="radio" class="s_website_form_input form-check-input" id="ojmhhokqo00k0" name="social_status" value="single" data-fill-with="undefined"/>
+                                                                        <label class="form-check-label s_website_form_check_label" for="ojmhhokqo00k0">Single</label>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="radio col-12 col-lg-4 col-md-6">
+                                                                    <div class="form-check">
+                                                                        <input type="radio" class="s_website_form_input form-check-input" id="ojmhhokqo00k1" name="social_status" value="married"/>
+                                                                        <label class="form-check-label s_website_form_check_label" for="ojmhhokqo00k1">Married</label>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="selection">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-sm-auto s_website_form_label" style="width: 200px" for="otw9q54lyaie">
+                                                            <span class="s_website_form_label_content">Gender</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <div class="row s_col_no_resize s_col_no_bgcolor s_website_form_multiple" data-name="gender" data-display="horizontal">
+                                                                <div class="radio col-12 col-lg-4 col-md-6">
+                                                                    <div class="form-check">
+                                                                        <input type="radio" class="s_website_form_input form-check-input" id="otw9q54lyaie0" name="gender" value="male" data-fill-with="undefined"/>
+                                                                        <label class="form-check-label s_website_form_check_label" for="otw9q54lyaie0">Male</label>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="radio col-12 col-lg-4 col-md-6">
+                                                                    <div class="form-check">
+                                                                        <input type="radio" class="s_website_form_input form-check-input" id="otw9q54lyaie1" name="gender" value="female"/>
+                                                                        <label class="form-check-label s_website_form_check_label" for="otw9q54lyaie1">Female</label>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="o65lqgjqkuc">
+                                                            <span class="s_website_form_label_content">Address</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" required="1" name="address" placeholder="" id="o65lqgjqkuc" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="onof0yuttjjb">
+                                                            <span class="s_website_form_label_content">Area</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" name="area" placeholder="" id="onof0yuttjjb" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oridhl89b22t">
+                                                            <span class="s_website_form_label_content">City</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" required="1" name="city" placeholder="" id="oridhl89b22t" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oimd8aticm1k">
+                                                            <span class="s_website_form_label_content">P.O. Box</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" name="po_box" placeholder="" id="oimd8aticm1k" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oktqfzmdzgss">
+                                                            <span class="s_website_form_label_content">Identity Card</span>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" required="1" name="identity_card" placeholder="" id="oktqfzmdzgss" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="olvfu565l0a">
+                                                            <span class="s_website_form_label_content">Document Type</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" name="document_type" placeholder="" id="olvfu565l0a" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="char">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="omq8n9xsesek">
+                                                            <span class="s_website_form_label_content">Place of Issue</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input class="form-control s_website_form_input" type="text" name="place_of_issue" placeholder="" id="omq8n9xsesek" data-fill-with="undefined"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="date">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="ofzjxls1oju">
+                                                            <span class="s_website_form_label_content">Issue Date</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <div class="s_website_form_date input-group date">
+                                                                <input type="text" class="form-control datetimepicker-input s_website_form_input" name="issue_date" placeholder="" id="ofzjxls1oju" data-fill-with="undefined"/>
+                                                                <div class="input-group-text o_input_group_date_icon cursor-pointer">
+                                                                    <i class="fa fa-calendar"/>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div data-name="Field" class="s_website_form_field mb-3 col-md-4" data-type="date">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="o11eatio4n1zc">
+                                                            <span class="s_website_form_label_content">Expiry Date</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <div class="s_website_form_date input-group date">
+                                                                <input type="text" class="form-control datetimepicker-input s_website_form_input" name="expiry_date" placeholder="" id="o11eatio4n1zc" data-fill-with="undefined"/>
+                                                                <div class="input-group-text o_input_group_date_icon cursor-pointer">
+                                                                    <i class="fa fa-calendar"/>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                                 <div class="text-end mt-3">
+                                                    <button type="button" class="btn btn-success next-step">Next</button>
+                                                </div>
+                                                
+                                </div>
+                                            
+                                        
+                                    
+                                   
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <div class="form-step d-none" data-step="1">
+                                       
+                                   
+                                        <h4 class="s_website_form_title mb-4">
+                                                Scientific Qualification
+                                        </h4>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_required" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="orql7on6ip2o">
+                                                    <span class="s_website_form_label_content">Degree</span>
+                                                    <span class="s_website_form_mark"> *</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="degree" placeholder="Degree" id="orql7on6ip2o" data-fill-with="undefined" required="1"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="float">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="olrhul51oo1p">
+                                                    <span class="s_website_form_label_content">GPA</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input type="number" class="form-control s_website_form_input" step="any" name="gpa" placeholder="" id="olrhul51oo1p" data-fill-with="undefined"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_required" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="obusgemz5b">
+                                                    <span class="s_website_form_label_content">Specialization</span>
+                                                    <span class="s_website_form_mark"> *</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="specialization" placeholder="" id="obusgemz5b" data-fill-with="undefined" required="1"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="osbf2ks9vhz">
+                                                    <span class="s_website_form_label_content">Institute</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="institute" placeholder="" id="osbf2ks9vhz" data-fill-with="undefined"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oyvb849zdl8">
+                                                    <span class="s_website_form_label_content">Appreciation</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="appreciation" placeholder="" id="oyvb849zdl8" data-fill-with="undefined"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_required" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="o5nhqycyvlrd">
+                                                    <span class="s_website_form_label_content">Place of Study</span>
+                                                    <span class="s_website_form_mark"> *</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="place_of_study" placeholder="" id="o5nhqycyvlrd" data-fill-with="undefined" required="1"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="osr0zoc8dora">
+                                                    <span class="s_website_form_label_content">Place of Graduation</span>
+                                                    <span class="s_website_form_mark"> *</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="place_of_graduation" placeholder="" id="osr0zoc8dora" data-fill-with="undefined" required="1"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="integer">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="ofs8xuwgo4k8">
+                                                    <span class="s_website_form_label_content">Years Spent</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input type="number" class="form-control s_website_form_input" step="1" name="years_spent" placeholder="" id="ofs8xuwgo4k8" data-fill-with="undefined"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                          <div class="text-end mt-3">
+                                              <button type="button" class="btn btn-secondary prev-step">Back</button>
+                                              <button type="button" class="btn btn-success next-step">Next</button>
+                                            </div>
+                                        
+                                        
+                                    </div>
+                                    
+                                    
+                                        <div class="form-step" data-step="2">
+
+                                            
+                                            <!--employment -->
+                                                <!-- Hidden prototype row -->
+                                                <div id="employment_prototype" style="display:none;">
+                                                    <h4 class="s_website_form_title employment-title mt-3">Company</h4>
+                                                    <div class="row">
+                                                        <div class="form-group col-md-4 mb-3">
+                                                            <label class="label-custom">Company</label>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                            <input type="text" name="emp_company_0" class="form-control" required="1"/>
+                                                        </div>
+                                                        <div class="form-group col-md-4 mb-3">
+                                                            <label class="label-custom">Job Title</label>
+                                                            <span class="s_website_form_mark"> *</span>
+                                                            <input type="text" name="emp_title_0" class="form-control" required="1"/>
+                                                        </div>
+                                                        <div class="form-group col-md-4 mb-3">
+                                                            <label class="label-custom">Salary</label>
+                                                            <input type="text" name="emp_salary_0" class="form-control"/>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="form-group">
+                                                        <label class="label-custom">Start Date</label>
+                                                        <span class="s_website_form_mark"> *</span>
+                                                        <!-- <input type="date" name="emp_start_0" class="form-control" required="1"/> -->
+                                                        <div class="col-sm">
+                                                            <div class="s_website_form_date input-group date">
+                                                                <input type="text" required="1" class="form-control datetimepicker-input s_website_form_input" name="emp_start_0" />
+                                                                <div class="input-group-text o_input_group_date_icon cursor-pointer">
+                                                                    <i class="fa fa-calendar"/>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label class="label-custom">End Date</label>
+                                                        <span class="s_website_form_mark"> *</span>
+                                                        <!-- <input type="date" name="emp_end_0" class="form-control" required="1"/> -->
+                                                        <div class="col-sm">
+                                                            <div class="s_website_form_date input-group date">
+                                                                <input type="text" required="1" class="form-control datetimepicker-input s_website_form_input" name="emp_end_0" placeholder="" data-fill-with="undefined"/>
+                                                                <div class="input-group-text o_input_group_date_icon cursor-pointer">
+                                                                    <i class="fa fa-calendar"/>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label class="label-custom">Work City</label>
+                                                        <span class="s_website_form_mark"> *</span>
+                                                        <input type="text" name="emp_city_0" class="form-control" required="1"/>
+                                                    </div>
+                                                    
+
+                                                    <div class="form-group">
+                                                        <label class="label-custom">Work Country Id</label>
+                                                        <span class="s_website_form_mark"> *</span>
+                                                        <select name="emp_country_id_0" class="form-control">
+                                                                <option id="oh0z746ox6yf0" value="3">Afghanistan</option>
+                                                                <option id="oh0z746ox6yf1" value="6">Albania</option>
+                                                                <option id="oh0z746ox6yf2" value="62">Algeria</option>
+                                                                <option id="oh0z746ox6yf3" value="11">American Samoa</option>
+                                                                <option id="oh0z746ox6yf4" value="1">Andorra</option>
+                                                                <option id="oh0z746ox6yf5" value="8">Angola</option>
+                                                                <option id="oh0z746ox6yf6" value="5">Anguilla</option>
+                                                                <option id="oh0z746ox6yf7" value="9">Antarctica</option>
+                                                                <option id="oh0z746ox6yf8" value="4">Antigua and Barbuda</option>
+                                                                <option id="oh0z746ox6yf9" value="10">Argentina</option>
+                                                                <option id="oh0z746ox6yf10" value="7">Armenia</option>
+                                                                <option id="oh0z746ox6yf11" value="14">Aruba</option>
+                                                                <option id="oh0z746ox6yf12" value="13">Australia</option>
+                                                                <option id="oh0z746ox6yf13" value="12">Austria</option>
+                                                                <option id="oh0z746ox6yf14" value="16">Azerbaijan</option>
+                                                                <option id="oh0z746ox6yf15" value="32">Bahamas</option>
+                                                                <option id="oh0z746ox6yf16" value="23">Bahrain</option>
+                                                                <option id="oh0z746ox6yf17" value="19">Bangladesh</option>
+                                                                <option id="oh0z746ox6yf18" value="18">Barbados</option>
+                                                                <option id="oh0z746ox6yf19" value="36">Belarus</option>
+                                                                <option id="oh0z746ox6yf20" value="20">Belgium</option>
+                                                                <option id="oh0z746ox6yf21" value="37">Belize</option>
+                                                                <option id="oh0z746ox6yf22" value="25">Benin</option>
+                                                                <option id="oh0z746ox6yf23" value="27">Bermuda</option>
+                                                                <option id="oh0z746ox6yf24" value="33">Bhutan</option>
+                                                                <option id="oh0z746ox6yf25" value="29">Bolivia</option>
+                                                                <option id="oh0z746ox6yf26" value="30">Bonaire, Sint Eustatius and Saba</option>
+                                                                <option id="oh0z746ox6yf27" value="17">Bosnia and Herzegovina</option>
+                                                                <option id="oh0z746ox6yf28" value="35">Botswana</option>
+                                                                <option id="oh0z746ox6yf29" value="34">Bouvet Island</option>
+                                                                <option id="oh0z746ox6yf30" value="31">Brazil</option>
+                                                                <option id="oh0z746ox6yf31" value="105">British Indian Ocean Territory</option>
+                                                                <option id="oh0z746ox6yf32" value="28">Brunei Darussalam</option>
+                                                                <option id="oh0z746ox6yf33" value="22">Bulgaria</option>
+                                                                <option id="oh0z746ox6yf34" value="21">Burkina Faso</option>
+                                                                <option id="oh0z746ox6yf35" value="24">Burundi</option>
+                                                                <option id="oh0z746ox6yf36" value="116">Cambodia</option>
+                                                                <option id="oh0z746ox6yf37" value="47">Cameroon</option>
+                                                                <option id="oh0z746ox6yf38" value="38">Canada</option>
+                                                                <option id="oh0z746ox6yf39" value="52">Cape Verde</option>
+                                                                <option id="oh0z746ox6yf40" value="123">Cayman Islands</option>
+                                                                <option id="oh0z746ox6yf41" value="40">Central African Republic</option>
+                                                                <option id="oh0z746ox6yf42" value="214">Chad</option>
+                                                                <option id="oh0z746ox6yf43" value="46">Chile</option>
+                                                                <option id="oh0z746ox6yf44" value="48">China</option>
+                                                                <option id="oh0z746ox6yf45" value="54">Christmas Island</option>
+                                                                <option id="oh0z746ox6yf46" value="39">Cocos (Keeling) Islands</option>
+                                                                <option id="oh0z746ox6yf47" value="49">Colombia</option>
+                                                                <option id="oh0z746ox6yf48" value="118">Comoros</option>
+                                                                <option id="oh0z746ox6yf49" value="42">Congo</option>
+                                                                <option id="oh0z746ox6yf50" value="45">Cook Islands</option>
+                                                                <option id="oh0z746ox6yf51" value="50">Costa Rica</option>
+                                                                <option id="oh0z746ox6yf52" value="97">Croatia</option>
+                                                                <option id="oh0z746ox6yf53" value="51">Cuba</option>
+                                                                <option id="oh0z746ox6yf54" value="53">Curaçao</option>
+                                                                <option id="oh0z746ox6yf55" value="55">Cyprus</option>
+                                                                <option id="oh0z746ox6yf56" value="56">Czech Republic</option>
+                                                                <option id="oh0z746ox6yf57" value="44">Côte d'Ivoire</option>
+                                                                <option id="oh0z746ox6yf58" value="41">Democratic Republic of the Congo</option>
+                                                                <option id="oh0z746ox6yf59" value="59">Denmark</option>
+                                                                <option id="oh0z746ox6yf60" value="58">Djibouti</option>
+                                                                <option id="oh0z746ox6yf61" value="60">Dominica</option>
+                                                                <option id="oh0z746ox6yf62" value="61">Dominican Republic</option>
+                                                                <option id="oh0z746ox6yf63" value="63">Ecuador</option>
+                                                                <option id="oh0z746ox6yf64" value="65">Egypt</option>
+                                                                <option id="oh0z746ox6yf65" value="209">El Salvador</option>
+                                                                <option id="oh0z746ox6yf66" value="87">Equatorial Guinea</option>
+                                                                <option id="oh0z746ox6yf67" value="67">Eritrea</option>
+                                                                <option id="oh0z746ox6yf68" value="64">Estonia</option>
+                                                                <option id="oh0z746ox6yf69" value="212">Eswatini</option>
+                                                                <option id="oh0z746ox6yf70" value="69">Ethiopia</option>
+                                                                <option id="oh0z746ox6yf71" value="72">Falkland Islands</option>
+                                                                <option id="oh0z746ox6yf72" value="74">Faroe Islands</option>
+                                                                <option id="oh0z746ox6yf73" value="71">Fiji</option>
+                                                                <option id="oh0z746ox6yf74" value="70">Finland</option>
+                                                                <option id="oh0z746ox6yf75" value="75">France</option>
+                                                                <option id="oh0z746ox6yf76" value="79">French Guiana</option>
+                                                                <option id="oh0z746ox6yf77" value="174">French Polynesia</option>
+                                                                <option id="oh0z746ox6yf78" value="215">French Southern Territories</option>
+                                                                <option id="oh0z746ox6yf79" value="76">Gabon</option>
+                                                                <option id="oh0z746ox6yf80" value="84">Gambia</option>
+                                                                <option id="oh0z746ox6yf81" value="78">Georgia</option>
+                                                                <option id="oh0z746ox6yf82" value="57">Germany</option>
+                                                                <option id="oh0z746ox6yf83" value="80">Ghana</option>
+                                                                <option id="oh0z746ox6yf84" value="81">Gibraltar</option>
+                                                                <option id="oh0z746ox6yf85" value="88">Greece</option>
+                                                                <option id="oh0z746ox6yf86" value="83">Greenland</option>
+                                                                <option id="oh0z746ox6yf87" value="77">Grenada</option>
+                                                                <option id="oh0z746ox6yf88" value="86">Guadeloupe</option>
+                                                                <option id="oh0z746ox6yf89" value="91">Guam</option>
+                                                                <option id="oh0z746ox6yf90" value="90">Guatemala</option>
+                                                                <option id="oh0z746ox6yf91" value="82">Guernsey</option>
+                                                                <option id="oh0z746ox6yf92" value="85">Guinea</option>
+                                                                <option id="oh0z746ox6yf93" value="92">Guinea-Bissau</option>
+                                                                <option id="oh0z746ox6yf94" value="93">Guyana</option>
+                                                                <option id="oh0z746ox6yf95" value="98">Haiti</option>
+                                                                <option id="oh0z746ox6yf96" value="95">Heard Island and McDonald Islands</option>
+                                                                <option id="oh0z746ox6yf97" value="236">Holy See (Vatican City State)</option>
+                                                                <option id="oh0z746ox6yf98" value="96">Honduras</option>
+                                                                <option id="oh0z746ox6yf99" value="94">Hong Kong</option>
+                                                                <option id="oh0z746ox6yf100" value="99">Hungary</option>
+                                                                <option id="oh0z746ox6yf101" value="108">Iceland</option>
+                                                                <option id="oh0z746ox6yf102" value="104">India</option>
+                                                                <option id="oh0z746ox6yf103" value="100">Indonesia</option>
+                                                                <option id="oh0z746ox6yf104" value="107">Iran</option>
+                                                                <option id="oh0z746ox6yf105" value="106">Iraq</option>
+                                                                <option id="oh0z746ox6yf106" value="101">Ireland</option>
+                                                                <option id="oh0z746ox6yf107" value="103">Isle of Man</option>
+                                                                <option id="oh0z746ox6yf108" value="102">Israel</option>
+                                                                <option id="oh0z746ox6yf109" value="109">Italy</option>
+                                                                <option id="oh0z746ox6yf110" value="111">Jamaica</option>
+                                                                <option id="oh0z746ox6yf111" value="113">Japan</option>
+                                                                <option id="oh0z746ox6yf112" value="110">Jersey</option>
+                                                                <option id="oh0z746ox6yf113" value="112">Jordan</option>
+                                                                <option id="oh0z746ox6yf114" value="124">Kazakhstan</option>
+                                                                <option id="oh0z746ox6yf115" value="114">Kenya</option>
+                                                                <option id="oh0z746ox6yf116" value="117">Kiribati</option>
+                                                                <option id="oh0z746ox6yf117" value="250">Kosovo</option>
+                                                                <option id="oh0z746ox6yf118" value="122">Kuwait</option>
+                                                                <option id="oh0z746ox6yf119" value="115">Kyrgyzstan</option>
+                                                                <option id="oh0z746ox6yf120" value="125">Laos</option>
+                                                                <option id="oh0z746ox6yf121" value="134">Latvia</option>
+                                                                <option id="oh0z746ox6yf122" value="126">Lebanon</option>
+                                                                <option id="oh0z746ox6yf123" value="131">Lesotho</option>
+                                                                <option id="oh0z746ox6yf124" value="130">Liberia</option>
+                                                                <option id="oh0z746ox6yf125" value="135">Libya</option>
+                                                                <option id="oh0z746ox6yf126" value="128">Liechtenstein</option>
+                                                                <option id="oh0z746ox6yf127" value="132">Lithuania</option>
+                                                                <option id="oh0z746ox6yf128" value="133">Luxembourg</option>
+                                                                <option id="oh0z746ox6yf129" value="147">Macau</option>
+                                                                <option id="oh0z746ox6yf130" value="141">Madagascar</option>
+                                                                <option id="oh0z746ox6yf131" value="155">Malawi</option>
+                                                                <option id="oh0z746ox6yf132" value="157">Malaysia</option>
+                                                                <option id="oh0z746ox6yf133" value="154">Maldives</option>
+                                                                <option id="oh0z746ox6yf134" value="144">Mali</option>
+                                                                <option id="oh0z746ox6yf135" value="152">Malta</option>
+                                                                <option id="oh0z746ox6yf136" value="142">Marshall Islands</option>
+                                                                <option id="oh0z746ox6yf137" value="149">Martinique</option>
+                                                                <option id="oh0z746ox6yf138" value="150">Mauritania</option>
+                                                                <option id="oh0z746ox6yf139" value="153">Mauritius</option>
+                                                                <option id="oh0z746ox6yf140" value="246">Mayotte</option>
+                                                                <option id="oh0z746ox6yf141" value="156">Mexico</option>
+                                                                <option id="oh0z746ox6yf142" value="73">Micronesia</option>
+                                                                <option id="oh0z746ox6yf143" value="138">Moldova</option>
+                                                                <option id="oh0z746ox6yf144" value="137">Monaco</option>
+                                                                <option id="oh0z746ox6yf145" value="146">Mongolia</option>
+                                                                <option id="oh0z746ox6yf146" value="139">Montenegro</option>
+                                                                <option id="oh0z746ox6yf147" value="151">Montserrat</option>
+                                                                <option id="oh0z746ox6yf148" value="136">Morocco</option>
+                                                                <option id="oh0z746ox6yf149" value="158">Mozambique</option>
+                                                                <option id="oh0z746ox6yf150" value="145">Myanmar</option>
+                                                                <option id="oh0z746ox6yf151" value="159">Namibia</option>
+                                                                <option id="oh0z746ox6yf152" value="168">Nauru</option>
+                                                                <option id="oh0z746ox6yf153" value="167">Nepal</option>
+                                                                <option id="oh0z746ox6yf154" value="165">Netherlands</option>
+                                                                <option id="oh0z746ox6yf155" value="160">New Caledonia</option>
+                                                                <option id="oh0z746ox6yf156" value="170">New Zealand</option>
+                                                                <option id="oh0z746ox6yf157" value="164">Nicaragua</option>
+                                                                <option id="oh0z746ox6yf158" value="161">Niger</option>
+                                                                <option id="oh0z746ox6yf159" value="163">Nigeria</option>
+                                                                <option id="oh0z746ox6yf160" value="169">Niue</option>
+                                                                <option id="oh0z746ox6yf161" value="162">Norfolk Island</option>
+                                                                <option id="oh0z746ox6yf162" value="120">North Korea</option>
+                                                                <option id="oh0z746ox6yf163" value="143">North Macedonia</option>
+                                                                <option id="oh0z746ox6yf164" value="148">Northern Mariana Islands</option>
+                                                                <option id="oh0z746ox6yf165" value="166">Norway</option>
+                                                                <option id="oh0z746ox6yf166" value="171">Oman</option>
+                                                                <option id="oh0z746ox6yf167" value="177">Pakistan</option>
+                                                                <option id="oh0z746ox6yf168" value="184">Palau</option>
+                                                                <option id="oh0z746ox6yf169" value="172">Panama</option>
+                                                                <option id="oh0z746ox6yf170" value="175">Papua New Guinea</option>
+                                                                <option id="oh0z746ox6yf171" value="185">Paraguay</option>
+                                                                <option id="oh0z746ox6yf172" value="173">Peru</option>
+                                                                <option id="oh0z746ox6yf173" value="176">Philippines</option>
+                                                                <option id="oh0z746ox6yf174" value="180">Pitcairn Islands</option>
+                                                                <option id="oh0z746ox6yf175" value="178">Poland</option>
+                                                                <option id="oh0z746ox6yf176" value="183">Portugal</option>
+                                                                <option id="oh0z746ox6yf177" value="181">Puerto Rico</option>
+                                                                <option id="oh0z746ox6yf178" value="186">Qatar</option>
+                                                                <option id="oh0z746ox6yf179" value="188">Romania</option>
+                                                                <option id="oh0z746ox6yf180" value="190">Russian Federation</option>
+                                                                <option id="oh0z746ox6yf181" value="191">Rwanda</option>
+                                                                <option id="oh0z746ox6yf182" value="187">Réunion</option>
+                                                                <option id="oh0z746ox6yf183" value="26">Saint Barthélémy</option>
+                                                                <option id="oh0z746ox6yf184" value="198">Saint Helena, Ascension and Tristan da Cunha</option>
+                                                                <option id="oh0z746ox6yf185" value="119">Saint Kitts and Nevis</option>
+                                                                <option id="oh0z746ox6yf186" value="127">Saint Lucia</option>
+                                                                <option id="oh0z746ox6yf187" value="140">Saint Martin (French part)</option>
+                                                                <option id="oh0z746ox6yf188" value="179">Saint Pierre and Miquelon</option>
+                                                                <option id="oh0z746ox6yf189" value="237">Saint Vincent and the Grenadines</option>
+                                                                <option id="oh0z746ox6yf190" value="244">Samoa</option>
+                                                                <option id="oh0z746ox6yf191" value="203">San Marino</option>
+                                                                <option id="oh0z746ox6yf192" value="192">Saudi Arabia</option>
+                                                                <option id="oh0z746ox6yf193" value="204">Senegal</option>
+                                                                <option id="oh0z746ox6yf194" value="189">Serbia</option>
+                                                                <option id="oh0z746ox6yf195" value="194">Seychelles</option>
+                                                                <option id="oh0z746ox6yf196" value="202">Sierra Leone</option>
+                                                                <option id="oh0z746ox6yf197" value="197">Singapore</option>
+                                                                <option id="oh0z746ox6yf198" value="210">Sint Maarten (Dutch part)</option>
+                                                                <option id="oh0z746ox6yf199" value="201">Slovakia</option>
+                                                                <option id="oh0z746ox6yf200" value="199">Slovenia</option>
+                                                                <option id="oh0z746ox6yf201" value="193">Solomon Islands</option>
+                                                                <option id="oh0z746ox6yf202" value="205">Somalia</option>
+                                                                <option id="oh0z746ox6yf203" value="247">South Africa</option>
+                                                                <option id="oh0z746ox6yf204" value="89">South Georgia and the South Sandwich Islands</option>
+                                                                <option id="oh0z746ox6yf205" value="121">South Korea</option>
+                                                                <option id="oh0z746ox6yf206" value="207">South Sudan</option>
+                                                                <option id="oh0z746ox6yf207" value="68">Spain</option>
+                                                                <option id="oh0z746ox6yf208" value="129">Sri Lanka</option>
+                                                                <option id="oh0z746ox6yf209" value="182">State of Palestine</option>
+                                                                <option id="oh0z746ox6yf210" value="195">Sudan</option>
+                                                                <option id="oh0z746ox6yf211" value="206">Suriname</option>
+                                                                <option id="oh0z746ox6yf212" value="200">Svalbard and Jan Mayen</option>
+                                                                <option id="oh0z746ox6yf213" value="196">Sweden</option>
+                                                                <option id="oh0z746ox6yf214" value="43">Switzerland</option>
+                                                                <option id="oh0z746ox6yf215" value="211">Syria</option>
+                                                                <option id="oh0z746ox6yf216" value="208">São Tomé and Príncipe</option>
+                                                                <option id="oh0z746ox6yf217" value="227">Taiwan</option>
+                                                                <option id="oh0z746ox6yf218" value="218">Tajikistan</option>
+                                                                <option id="oh0z746ox6yf219" value="228">Tanzania</option>
+                                                                <option id="oh0z746ox6yf220" value="217">Thailand</option>
+                                                                <option id="oh0z746ox6yf221" value="223">Timor-Leste</option>
+                                                                <option id="oh0z746ox6yf222" value="216">Togo</option>
+                                                                <option id="oh0z746ox6yf223" value="219">Tokelau</option>
+                                                                <option id="oh0z746ox6yf224" value="222">Tonga</option>
+                                                                <option id="oh0z746ox6yf225" value="225">Trinidad and Tobago</option>
+                                                                <option id="oh0z746ox6yf226" value="221">Tunisia</option>
+                                                                <option id="oh0z746ox6yf227" value="220">Turkmenistan</option>
+                                                                <option id="oh0z746ox6yf228" value="213">Turks and Caicos Islands</option>
+                                                                <option id="oh0z746ox6yf229" value="226">Tuvalu</option>
+                                                                <option id="oh0z746ox6yf230" value="224">Türkiye</option>
+                                                                <option id="oh0z746ox6yf231" value="232">USA Minor Outlying Islands</option>
+                                                                <option id="oh0z746ox6yf232" value="230">Uganda</option>
+                                                                <option id="oh0z746ox6yf233" value="229">Ukraine</option>
+                                                                <option id="oh0z746ox6yf234" value="2">United Arab Emirates</option>
+                                                                <option id="oh0z746ox6yf235" value="231">United Kingdom</option>
+                                                                <option id="oh0z746ox6yf236" value="233">United States</option>
+                                                                <option id="oh0z746ox6yf237" value="234">Uruguay</option>
+                                                                <option id="oh0z746ox6yf238" value="235">Uzbekistan</option>
+                                                                <option id="oh0z746ox6yf239" value="242">Vanuatu</option>
+                                                                <option id="oh0z746ox6yf240" value="238">Venezuela</option>
+                                                                <option id="oh0z746ox6yf241" value="241">Vietnam</option>
+                                                                <option id="oh0z746ox6yf242" value="239">Virgin Islands (British)</option>
+                                                                <option id="oh0z746ox6yf243" value="240">Virgin Islands (USA)</option>
+                                                                <option id="oh0z746ox6yf244" value="243">Wallis and Futuna</option>
+                                                                <option id="oh0z746ox6yf245" value="66">Western Sahara</option>
+                                                                <option id="oh0z746ox6yf246" value="245">Yemen</option>
+                                                                <option id="oh0z746ox6yf247" value="248">Zambia</option>
+                                                                <option id="oh0z746ox6yf248" value="249">Zimbabwe</option>
+                                                                <option id="oh0z746ox6yf249" value="15">Åland Islands</option>
+                                                            </select>
+
+
+                                                    </div>
+                                                    <button type="button" class="remove-emp mt-2 mb-4 btn  btn-outline-danger">Remove</button>
+                                                </div>
+                                                <!-- Visible repeater container -->
+                                                
+                                                <div id="employment_repeater" class="mt-2"/>
+                                                <button type="button" id="add_employment" class="btn mb-2  btn-secondary mt-2">+ Add Employment</button>
+                                                <!-- Hidden payload -->
+                                                <input type="hidden" name="employment_json" id="employment_json"/>
+                                                <!--end -->
+                                                
+                                            
+                                                
+                                                
+                                                
+                                                <div class="col-12 mb-0 py-2 s_website_form_field s_website_form_dnone" data-type="record" data-model="hr.job">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-4 col-sm-auto s_website_form_label" style="width: 200px" for="recruitment7">
+                                                            <span class="s_website_form_label_content">Job</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input id="recruitment7" type="hidden" class="form-control s_website_form_input" name="job_id"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 mb-0 py-2 s_website_form_field s_website_form_dnone" data-type="record" data-model="hr.department">
+                                                    <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                        <label class="col-4 col-sm-auto s_website_form_label" style="width: 200px" for="recruitment8">
+                                                            <span class="s_website_form_label_content">Department</span>
+                                                        </label>
+                                                        <div class="col-sm">
+                                                            <input id="recruitment8" type="hidden" class="form-control s_website_form_input" name="department_id"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                
+                                              <div class="text-end mt-3">
+                                                  <button type="button" class="btn btn-secondary prev-step">Back</button>
+                                                  <button type="button" class="btn btn-success next-step">Next</button>
+                                                </div>
+                                                
+                                        </div>
+                       
+                                             
+                                     
+                                        
+                                    <div class="form-step d-none" data-step="3">
+                                        <h4 class="s_website_form_title">Training Courses</h4>
+
+                                    <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_required" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="od16r7dd5afd">
+                                                    <span class="s_website_form_label_content">Course Name</span>
+                                                    <span class="s_website_form_mark"> *</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="course_name" placeholder="" id="od16r7dd5afd" data-fill-with="undefined" required="1"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="ov1y4dnl92h8">
+                                                    <span class="s_website_form_label_content">Training Center</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="training_center" placeholder="" id="ov1y4dnl92h8" data-fill-with="undefined"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="char">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="o1c4ki5bvy5a">
+                                                    <span class="s_website_form_label_content">Training City</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <input class="form-control s_website_form_input" type="text" name="training_city" placeholder="" id="o1c4ki5bvy5a" data-fill-with="undefined"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="date">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="ouacicmpkh6">
+                                                    <span class="s_website_form_label_content">Training From Date</span>
+                                                    <span class="s_website_form_mark"> *</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <div class="s_website_form_date input-group date">
+                                                        <input type="text" class="form-control datetimepicker-input s_website_form_input" name="training_from_date" placeholder="" id="ouacicmpkh6" data-fill-with="undefined" required="1"/>
+                                                        <div class="input-group-text o_input_group_date_icon cursor-pointer">
+                                                            <i class="fa fa-calendar"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="date">
+                                            <div class="row s_col_no_resize s_col_no_bgcolor">
+                                                <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oo8gk8uw4dt">
+                                                    <span class="s_website_form_label_content">Training To Date</span>
+                                                    <span class="s_website_form_mark"> *</span>
+                                                </label>
+                                                <div class="col-sm">
+                                                    <div class="s_website_form_date input-group date">
+                                                        <input type="text" class="form-control datetimepicker-input s_website_form_input" name="training_to_date" placeholder="" id="oo8gk8uw4dt" data-fill-with="undefined" required="1"/>
+                                                        <div class="input-group-text o_input_group_date_icon cursor-pointer">
+                                                            <i class="fa fa-calendar"/>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                             <div class="text-end mt-3">
+                                              <button type="button" class="btn btn-secondary prev-step">Back</button>
+                                              <button type="button" class="btn btn-success next-step">Next</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    
+                                    
+                                    <div class="form-step d-none" data-step="4">
+                                    <h4 class="s_website_form_title">English Language Level</h4>
+                                    <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="many2one">
+                                        <div class="row s_col_no_resize s_col_no_bgcolor">
+                                            <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="ofbptqeu2lfs">
+                                                <span class="s_website_form_label_content">Reading</span>
+                                            </label>
+                                            <div class="col-sm">
+                                                <select class="form-select s_website_form_input" name="reading_level" id="ofbptqeu2lfs">
+                                                    <option id="ofbptqeu2lfs0" value="basic" selected="selected">Basic</option>
+                                                    <option id="ofbptqeu2lfs1" value="intermediate">Intermediate</option>
+                                                    <option id="ofbptqeu2lfs2" value="advanced">Advanced</option>
+                                                    <option id="ofbptqeu2lfs3" value="fluent">Fluent</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="many2one">
+                                        <div class="row s_col_no_resize s_col_no_bgcolor">
+                                            <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="oahytmxlq72w">
+                                                <span class="s_website_form_label_content">Writing</span>
+                                            </label>
+                                            <div class="col-sm">
+                                                <select class="form-select s_website_form_input" name="writing_level" id="oahytmxlq72w">
+                                                    <option id="oahytmxlq72w0" value="basic">Basic</option>
+                                                    <option id="oahytmxlq72w1" value="intermediate">Intermediate</option>
+                                                    <option id="oahytmxlq72w2" value="advanced">Advanced</option>
+                                                    <option id="oahytmxlq72w3" value="fluent">Fluent</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="many2one">
+                                        <div class="row s_col_no_resize s_col_no_bgcolor">
+                                            <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="og86c0pm7ck4">
+                                                <span class="s_website_form_label_content">Speaking</span>
+                                            </label>
+                                            <div class="col-sm">
+                                                <select class="form-select s_website_form_input" name="speaking_level" id="og86c0pm7ck4">
+                                                    <option id="og86c0pm7ck40" value="basic" selected="selected">Basic</option>
+                                                    <option id="og86c0pm7ck41" value="intermediate">Intermediate</option>
+                                                    <option id="og86c0pm7ck42" value="advanced">Advanced</option>
+                                                    <option id="og86c0pm7ck43" value="fluent">Fluent</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_required" data-type="char">
+                                        <div class="row s_col_no_resize s_col_no_bgcolor">
+                                            <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="o031a05v2xxim">
+                                                <span class="s_website_form_label_content">Position Title</span>
+                                                <span class="s_website_form_mark">         *</span>
+                                            </label>
+                                            <div class="col-sm">
+                                                <input class="form-control s_website_form_input" type="text" name="position_title" required="1" placeholder="" id="o031a05v2xxim" data-fill-with="undefined"/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Field" class="s_website_form_field mb-3 col-12" data-type="char">
+                                        <div class="row s_col_no_resize s_col_no_bgcolor">
+                                            <label class="col-form-label col-sm-auto s_website_form_label" style="width: 200px" for="opznvja2f5uf">
+                                                <span class="s_website_form_label_content">Preferred Location</span>
+                                            </label>
+                                            <div class="col-sm">
+                                                <input class="form-control s_website_form_input" type="text" name="preferred_location" placeholder="" id="opznvja2f5uf" data-fill-with="undefined"/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required" data-type="binary">
+                                        <div class="row s_col_no_resize s_col_no_bgcolor">
+                                            <label class="col-sm-auto s_website_form_label" style="width: 200px" for="oa3lumkbhq2">
+                                                <span class="s_website_form_label_content">Resume</span>
+                                                <span class="s_website_form_mark"> *</span>
+                                            </label>
+                                            <div class="col-sm">
+                                                <input type="file" class="form-control s_website_form_input" name="Resume" required="1" id="oa3lumkbhq2" data-max-files-number="1" data-max-file-size="1" data-fill-with="undefined"/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                 
+                                    
+                                
+                                     
+                                    
+                                    
+                                    <button type="button" class="btn btn-secondary prev-step">Back</button>
+                                        <div class="col-12 s_website_form_submit mb64" data-name="Submit Button">
+                                            <div class="alert alert-warning mt-2 d-none" id="warning-message">An application already exists for admin@example.com. Duplicates might be rejected.  In case of issue, contact OdooBot, odoobot@example.com</div>
+                                            <div style="width: 200px" class="s_website_form_label"/>
+                                            <!-- <a href="#" role="button" class="btn btn-primary btn-lg s_website_form_send" id="apply-btn">I'm feeling lucky</a> -->
+                                           <button type="submit" class="btn btn-primary btn-lg s_website_form_send" id="apply-btn">I'm feeling lucky</button>
+
+                                            <span id="s_website_form_result" class="me-2 small text-danger"/>
+                                        </div>
+                                    </div>
+                                
+                                </div>
+                        
+                            </form>
+                        </div>
+                    </section>
+                   
+                   </div>
+                   
+                    <section class="col-12 col-md-3 ps-5">
+                        <a role="button" t-attf-href="/jobs/#{slug(job)}" class="btn btn-outline-primary btn-lg mb16 o_apply_description_link">
+                            <i class="oi oi-arrow-left"/> Job Description
+                        
+                        
+                        
+                        
+                        
+                        </a>
+                        <div t-if="job.name" class="d-flex flex-column align-items-baseline">
+                            <span class="text-muted small">Job</span>
+                            <h6 t-field="job.name"/>
+                        </div>
+                        <div class="d-flex flex-column align-items-baseline">
+                            <span class="text-muted small">Location</span>
+                            <h6 t-if="job.address_id" t-field="job.address_id" t-options="{                                 &quot;widget&quot;: &quot;contact&quot;,                                 &quot;fields&quot;: [&quot;city&quot;],                                 &quot;no_tag_br&quot;: True,                                 &quot;no_marker&quot;: True                             }"/>
+                            <h6 t-else="">Remote</h6>
+                        </div>
+                        <div t-if="job.department_id" class="d-flex flex-column align-items-baseline">
+                            <span class="text-muted small">Department</span>
+                            <h6 t-field="job.department_id"/>
+                        </div>
+                        <div t-if="job.contract_type_id" class="d-flex flex-column align-items-baseline">
+                            <span class="text-muted small">Employment Type</span>
+                            <h6 t-field="job.contract_type_id"/>
+                        </div>
+                        <hr t-if="job.job_details" class="w-50 my-3"/>
+                        <div t-field="job.job_details"/>
+                    </section>
+                </div>
+            </div>
+            
+<script>
+    /** @odoo-module **/
+
+document.addEventListener("DOMContentLoaded", function () {
+    const steps = document.querySelectorAll(".form-step");
+    const menuItems = document.querySelectorAll(".step-menu .list-group-item");
+    const submitButton = document.querySelector("#apply-btn");
+    let currentStep = 0;
+
+    function showStep(index) {
+        steps.forEach((step, i) => {
+            step.classList.toggle("d-none", i !== index);
+        });
+        menuItems.forEach((item, i) => {
+            item.classList.toggle("active", i === index);
+        });
+        currentStep = index;
+    }
+
+    document.querySelectorAll(".next-step").forEach(btn => {
+        btn.addEventListener("click", () => {
+            if (currentStep &lt; steps.length - 1) showStep(currentStep + 1);
+        });
+    });
+
+    document.querySelectorAll(".prev-step").forEach(btn => {
+        btn.addEventListener("click", () => {
+            if (currentStep > 0) showStep(currentStep - 1);
+        });
+    });
+
+    menuItems.forEach((item, index) => {
+        item.addEventListener("click", () => {
+            showStep(index);
+        });
+    });
+
+    <!-- // 💡 Handle form submission: jump to first invalid field
+    if (submitButton) {
+        submitButton.addEventListener("click", function (e) {
+            // Allow Odoo's normal validation to run first
+            setTimeout(() => {
+                const firstInvalid = document.querySelector(".is-invalid");
+                if (firstInvalid) {
+                    // Find which step contains the invalid field
+                    const stepContainingError = [...steps].findIndex(step =>
+                        step.contains(firstInvalid)
+                    );
+                    if (stepContainingError !== -1 &amp;&amp; stepContainingError !== currentStep) {
+                        showStep(stepContainingError);
+                        firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+                    }
+                }
+            }, 100); // Slight delay to allow Odoo to add is-invalid classes
+        });
+    } -->
+
+    showStep(currentStep);
+});
+
+
+
+
+
+</script>
+
+
+           
+
+
+        </xpath>
+    </template>
+</odoo>

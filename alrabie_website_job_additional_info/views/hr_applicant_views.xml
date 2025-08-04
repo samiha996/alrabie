@@ -1,0 +1,125 @@
+<odoo>
+  <record id="view_hr_applicant_form_additional" model="ir.ui.view">
+    <field name="name">hr.applicant.form.nationalities</field>
+    <field name="model">hr.applicant</field>
+    <field name="inherit_id" ref="hr_recruitment.hr_applicant_view_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//notebook" position="inside">
+        <page string="Additional Info" name="page_additional_info">
+          <group string="Personal Info" colspan="2">
+            <field name="middle_name"/>
+            <field name="last_name"/>
+            <field name="date_of_birth"/>
+            <field name="nationality_1_id"/>
+            <field name="nationality_2_id"/>
+            <field name="religion"/>
+            <field name="social_insurance"/>
+            <field name="disease"/>
+            <field name="civil_court"/>
+            <field name="social_status"/>
+            <field name="gender"/>
+            <field name="address"/>
+            <field name="area"/>
+            <field name="city"/>
+            <field name="po_box"/>
+            <field name="identity_card"/>
+            <field name="document_type"/>
+            <field name="place_of_issue"/>
+            <field name="issue_date"/>
+            <field name="expiry_date"/>
+            <field name="previously_worked" widget="selection"/>
+          </group>
+          
+        <group string="Specialization" colspan="2">
+            
+          <field name="degree"/>
+          <field name="gpa"/>
+          <field name="specialization"/>
+          <field name="institute"/>
+          <field name="appreciation"/>
+          <field name="place_of_study"/>
+          <field name="place_of_graduation"/>
+          <field name="years_spent"/>
+
+
+        </group>
+        
+        <group string="Training Courses" colspan="2">
+
+          <field name="course_name"/>
+          <field name="training_center"/>
+          <field name="training_city"/>
+          <field name="training_from_date"/>
+          <field name="training_to_date"/>
+
+        </group>
+
+        <group string="English Level" colspan="2">
+
+          
+          <field name="reading_level"/>
+          <field name="writing_level"/>
+          <field name="speaking_level"/>
+          
+
+        </group>
+
+        <group string="Position">
+
+          <field name="position_title"/>
+          <field name="preferred_location"/>
+
+        </group>
+       
+        
+        </page>
+        <page string="Employment History" name="page_employment_history">
+          <field name="employment_ids" nolabel="1">
+            <list editable="bottom">
+              <field name="company_name"/>
+              <field name="job_title"/>
+              <field name="salary"/>
+              <field name="work_city"/>
+              <field name="work_country"/>
+              <field name="start_date"/>
+              <field name="end_date"/>
+             
+            </list>
+            
+          </field>
+        </page>
+     
+
+
+      </xpath>
+    </field>
+  </record>
+
+     <record id="view_hr_applicant_search_ext" model="ir.ui.view">
+    <field name="name">hr.applicant.search.extended</field>
+    <field name="model">hr.applicant</field>
+    <field name="inherit_id" ref="hr_recruitment.hr_applicant_view_search_bis"/>
+    <field name="arch" type="xml">
+
+      <!-- ─── Filters ─────────────────────────────────────────────────────────-->
+
+      <xpath expr="//filter[@name='my_applications']" position="after">
+        <!-- Previously Worked -->
+        <filter name="filter_previously_worked_yes"
+                string="Previously Worked: Yes"
+                domain="[('previously_worked','=','yes')]"/>
+        <filter name="filter_previously_worked_no"
+                string="Previously Worked: No"
+                domain="[('previously_worked','=','no')]"/>
+
+        
+      </xpath>
+
+      <!-- ─── Group By ────────────────────────────────────────────────────────-->
+
+      
+
+    </field>
+  </record>
+
+</odoo>
